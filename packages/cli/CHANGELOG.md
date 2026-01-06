@@ -1,5 +1,11 @@
 # vercel
 
+## 50.1.6
+
+### Patch Changes
+
+- Don't allow prefix of `dpl_` for prebuilt IDs ([#14496](https://github.com/vercel/vercel/pull/14496))
+
 ## 50.1.5
 
 ### Patch Changes
